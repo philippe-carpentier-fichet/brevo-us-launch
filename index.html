@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brevo US Launch | Philippe Carpentier</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        details summary { cursor: pointer; }
+        details summary::-webkit-details-marker { display: none; }
+        details summary::before { content: '+ '; font-weight: 700; color: #a3e635; }
+        details[open] summary::before { content: '- '; }
+        .scoring-box { border: 1px solid #374151; background: #111827; }
+        pre.email-template { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 16px; font-size: 13px; line-height: 1.6; overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #374151; font-size: 14px; }
+        th { color: #a3e635; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+        .mermaid { background: #111827; border-radius: 12px; padding: 24px; }
+        .timeline-box { border: 1px solid #374151; border-radius: 8px; padding: 16px; text-align: center; flex: 1; }
+        .section-divider { height: 1px; background: linear-gradient(to right, transparent, #374151, transparent); }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { lime: { 400: '#a3e635' } }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-950 text-gray-300 min-h-screen">
+
+    <!-- HERO -->
+    <header class="py-20 text-center border-b border-gray-800">
+        <div class="max-w-3xl mx-auto px-6">
+            <h1 class="text-5xl font-black text-white tracking-tight mb-4">BREVO US LAUNCH</h1>
+            <p class="text-lg text-gray-400">Philippe Carpentier | Case A | April 2026</p>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-6 py-16 space-y-20">
+
+        <!-- THE PROBLEM -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Problem</h2>
+            <p class="text-lg leading-relaxed">
+                Brevo charges per email sent, not per contact stored. A 25K-contact Shopify merchant pays ~$35/mo on Brevo vs ~$230/mo on Mailchimp vs ~$350/mo on Klaviyo. The product sells itself once someone sees the numbers.
+            </p>
+            <p class="text-xl font-semibold text-lime-400 mt-4">The problem: in the US, nobody is looking.</p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- THE STRATEGY -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Strategy</h2>
+            <p class="leading-relaxed mb-4">
+                Target price-squeezed Shopify merchants with educational outbound that drives them to Brevo's own savings calculator. Route interested replies into Brevo CRM. Close the loop: feed conversion data back to Google Ads so ad spend optimizes on real customers, not just clicks.
+            </p>
+            <p class="leading-relaxed">
+                Two channels at launch: cold email (pipeline engine) and Google Ads on competitor keywords (high-intent capture). Everything else comes later, earned by results.
+            </p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- THE ICP -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The ICP</h2>
+            <p class="text-lg font-semibold text-white mb-4">
+                US e-commerce brands ($1-10M) on Shopify, currently running Mailchimp or Klaviyo.
+            </p>
+            <p class="leading-relaxed mb-4">
+                Every variable is detectable: platform (BuiltWith), email tool (BuiltWith), revenue (Store Leads), decision-makers (Clay). Zero to a qualified 500-contact list in one day.
+            </p>
+            <p class="leading-relaxed mb-6">
+                <span class="text-white font-medium">Why Shopify first:</span> highest density in the $1-10M band. Brevo has a native Shopify app with real-time sync. Merchants switch email tools easily (uninstall one app, install another).
+            </p>
+            <div class="space-y-3">
+                <details class="bg-gray-900 rounded-lg p-4">
+                    <summary class="text-gray-400 font-medium">Rejected: SaaS Startups (Seed-A)</summary>
+                    <p class="mt-3 text-gray-500 text-sm">Developer buyers default to tools with dev brand (Resend, Postmark). Brevo has no credibility in startup circles. Loops is eating this segment.</p>
+                </details>
+                <details class="bg-gray-900 rounded-lg p-4">
+                    <summary class="text-gray-400 font-medium">Rejected: Professional Services</summary>
+                    <p class="mt-3 text-gray-500 text-sm">No tech-stack signal to prospect on. Risk-averse buyers who Google "best CRM" and pick HubSpot. Brevo's CRM is too basic.</p>
+                </details>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- THE PAIN -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Pain. Why Now.</h2>
+            <div class="flex gap-4 mb-6">
+                <div class="timeline-box">
+                    <p class="text-lime-400 font-bold text-sm mb-2">Q1 2026</p>
+                    <p class="text-white font-semibold">MAILCHIMP</p>
+                    <p class="text-sm text-gray-400 mt-2">+11-13% price hike<br>April 2026<br>Notices going out NOW</p>
+                </div>
+                <div class="timeline-box">
+                    <p class="text-lime-400 font-bold text-sm mb-2">Q2-Q3 2026</p>
+                    <p class="text-white font-semibold">KLAVIYO CLIFF</p>
+                    <p class="text-sm text-gray-400 mt-2">$720/mo at 50K contacts<br>Annual renewals Q1/Q3</p>
+                </div>
+                <div class="timeline-box">
+                    <p class="text-lime-400 font-bold text-sm mb-2">H2 2026</p>
+                    <p class="text-white font-semibold">YOTPO REFUGEES</p>
+                    <p class="text-sm text-gray-400 mt-2">Promo pricing expires<br>Aug-Dec 2026</p>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500">Each trigger is detectable via Clay + BuiltWith: installed tools, churned technologies, job posts.</p>
+            <details class="bg-gray-900 rounded-lg p-4 mt-4">
+                <summary class="text-gray-400 font-medium">Yotpo context</summary>
+                <p class="mt-3 text-gray-500 text-sm">Yotpo sunset their entire email+SMS product in December 2025. ~3,500-5,000 Shopify merchants were forced to migrate. Most panic-chose Klaviyo on 12-month promo pricing. Those promos expire Aug-Dec 2026. These are price-sensitive merchants who chose Yotpo partly because it was cheap.</p>
+            </details>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- THE CHANNELS -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Channels</h2>
+            <p class="mb-6">Two channels at launch. Not five. Pick what works, add later.</p>
+            <div class="space-y-4 mb-6">
+                <div class="bg-gray-900 rounded-lg p-5">
+                    <p class="text-white font-semibold mb-2">1. Cold email (Instantly)</p>
+                    <p class="text-sm">Primary engine. Signal-based targeting to ICP list. 4-touch sequences, secondary domains, US tone. This is what generates meetings.</p>
+                </div>
+                <div class="bg-gray-900 rounded-lg p-5">
+                    <p class="text-white font-semibold mb-2">2. Google Ads (competitor keywords)</p>
+                    <p class="text-sm">High-intent capture. Exact-match keywords only: <code class="text-lime-400">[mailchimp alternative]</code>, <code class="text-lime-400">[klaviyo alternative]</code>, <code class="text-lime-400">[switch from mailchimp]</code>. Sends to Brevo's existing comparison pages. AB test: current signup flow vs form capture with GCLID.</p>
+                </div>
+            </div>
+            <p class="text-sm mb-6"><span class="text-white font-medium">How they work together:</span> Cold email creates awareness (prospect sees Brevo when they click the calculator). Google Ads captures the search they do after. The two channels compound each other.</p>
+            <details class="bg-gray-900 rounded-lg p-4">
+                <summary class="text-gray-400 font-medium">Later (Month 3+, earned not launched)</summary>
+                <div class="mt-3 text-gray-500 text-sm space-y-2">
+                    <p><strong class="text-gray-400">Shopify agency partnerships.</strong> Implementing partners who recommend Brevo during platform migrations. Each agency can bring 10-50 merchants.</p>
+                    <p><strong class="text-gray-400">Visitor ID (RB2B/Leadpipe).</strong> Person-level identification on US traffic. Revisit once there's meaningful US web traffic.</p>
+                </div>
+            </details>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- COLD EMAIL -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Cold Email Approach</h2>
+            <p class="mb-2"><span class="text-white font-medium">Voice:</span> We are Brevo's hands. Confident, educational, helpful. Never denigrate. We use Brevo's own language: "only pay for what you send," "all-in-one," "no credit card needed."</p>
+            <p class="mb-2"><span class="text-white font-medium">What we know:</span> company name, email tool, Shopify store, revenue band, vertical, decision-maker name. We do NOT know subscriber count or actual bill. We never fake numbers.</p>
+            <p class="mb-6"><span class="text-white font-medium">Conversion tool:</span> Brevo's savings calculator. The prospect enters their own numbers. The click is trackable in Instantly.</p>
+
+            <h3 class="text-sm font-bold text-lime-400 uppercase tracking-wider mb-3">Sequence Logic</h3>
+            <div class="overflow-x-auto mb-6">
+                <table>
+                    <thead><tr><th>Touch</th><th>Objective</th><th>CTA</th><th>Outcome</th></tr></thead>
+                    <tbody>
+                        <tr><td class="text-white">1 (day 0)</td><td>Educate. Drive to calculator.</td><td>Calculator link</td><td>Link click</td></tr>
+                        <tr><td class="text-white">2 (day 3)</td><td>New angle. Re-engage.</td><td>Calculator link</td><td>Link click</td></tr>
+                        <tr><td class="text-white">3 (day 7)</td><td>Convert engaged to meeting</td><td>Meetings link</td><td>Meeting booked</td></tr>
+                        <tr><td class="text-white">4 (day 14)</td><td>Last chance, zero friction</td><td>Calculator link</td><td>Link click</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm mb-6">Touch 3 branches: if they clicked in touch 1 or 2, send meeting booking link. If not, send calculator again.</p>
+
+            <h3 class="text-sm font-bold text-lime-400 uppercase tracking-wider mb-3">Subject Lines (AB test, kill loser by day 10)</h3>
+            <div class="overflow-x-auto mb-6">
+                <table>
+                    <thead><tr><th>Subject</th><th>What it opens in their head</th></tr></thead>
+                    <tbody>
+                        <tr><td class="text-white font-mono text-sm">{company} is probably overpaying for email marketing</td><td>"Am I? How would they know?"</td></tr>
+                        <tr><td class="text-white font-mono text-sm">{first_name} quick math on {company}'s email marketing costs</td><td>"What math? About MY costs?"</td></tr>
+                        <tr><td class="text-white font-mono text-sm">only pay for what you send</td><td>"That's not how mine works. What does this mean?"</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-sm font-bold text-lime-400 uppercase tracking-wider mb-3">Touch 1 Example</h3>
+            <pre class="email-template text-gray-300"><code>Subject: {company} is probably overpaying for email marketing
+
+Hi {first_name},
+
+Most {vertical} Shopify brands on Mailchimp don't realize they're
+paying for contacts who never open their emails. Unsubscribes count
+toward your plan too.
+
+There's a different model: you only pay for what you actually send.
+Same automations, same flows. Abandoned cart, welcome series,
+post-purchase. All of it.
+
+Here's a quick calculator to see what {company} would pay instead.
+Takes about 30 seconds:
+https://www.brevo.com/mailchimp/
+
+{sender}</code></pre>
+
+            <div class="mt-6 space-y-3">
+                <details class="bg-gray-900 rounded-lg p-4">
+                    <summary class="text-gray-400 font-medium">Full 4-touch sequence + Klaviyo variant</summary>
+                    <div class="mt-4 space-y-6 text-sm">
+                        <div>
+                            <p class="text-white font-medium mb-2">Touch 2 (day 3). Hidden costs.</p>
+                            <pre class="email-template text-gray-300"><code>Subject: re: {company} is probably overpaying for email marketing
+
+Hi {first_name},
+
+One more thing most Shopify brands discover too late. Mailchimp
+charges extra for SMS. And transactional emails (order confirmations,
+shipping updates) need a separate tool.
+
+Some platforms include all of that in one place. Email, SMS,
+WhatsApp, transactional. One dashboard, one bill.
+
+Same calculator if you want to check {company}'s numbers:
+https://www.brevo.com/mailchimp/
+
+{sender}</code></pre>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium mb-2">Touch 3 (day 7). Clickers get meeting link:</p>
+                            <pre class="email-template text-gray-300"><code>Subject: re: {company} is probably overpaying for email marketing
+
+Hi {first_name},
+
+Glad the numbers were worth a look.
+
+If you want to see what switching looks like for {company}'s Shopify
+setup, I can walk you through it. Most stores are fully moved in a
+couple of days. Everything transfers: contacts, automations, templates.
+
+Here's my calendar if 15 minutes works:
+{brevo_meetings_link}
+
+{sender}</code></pre>
+                            <p class="text-white font-medium mt-4 mb-2">Non-clickers get calculator again:</p>
+                            <pre class="email-template text-gray-300"><code>Subject: re: {company} is probably overpaying for email marketing
+
+Hi {first_name},
+
+Switching email marketing tools sounds like a big project. For
+Shopify stores it's actually simple. Integration takes about 10
+minutes. Contacts sync automatically. Most brands are fully moved
+in a couple of days.
+
+If you're curious what {company} would save, this takes 30 seconds:
+https://www.brevo.com/mailchimp/
+
+{sender}</code></pre>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium mb-2">Touch 4 (day 14). Last chance.</p>
+                            <pre class="email-template text-gray-300"><code>Subject: re: {company} is probably overpaying for email marketing
+
+{first_name}. Probably not the right time.
+
+If email marketing costs come up at renewal, this calculator takes
+30 seconds: https://www.brevo.com/mailchimp/
+
+No credit card, no signup. Just the numbers.
+
+{sender}</code></pre>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium mb-2">Klaviyo variant:</p>
+                            <p class="text-gray-400">Same structure. Different pain: cost acceleration as list grows. Subject: <code class="text-lime-400">{company}'s email marketing costs at this growth rate</code>. Body: "Klaviyo charges per active profile. As {company} grows, that bill grows with it. There's a model where it doesn't." Link: brevo.com/klaviyo/. Separate Instantly campaign.</p>
+                        </div>
+                    </div>
+                </details>
+                <details class="bg-gray-900 rounded-lg p-4">
+                    <summary class="text-gray-400 font-medium">Email rules + Clay personalization</summary>
+                    <div class="mt-4 text-sm text-gray-400 space-y-4">
+                        <div>
+                            <p class="text-white font-medium mb-2">Rules:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-500">
+                                <li>40-65 words per touch. Under 70 hard ceiling.</li>
+                                <li>Brevo voice: confident, educational, helpful. Never denigrate.</li>
+                                <li>Brevo is never named in the email body.</li>
+                                <li>Plain text only. No images, no HTML, no tracking pixels.</li>
+                                <li>Thread reply (re:) for touches 2-4.</li>
+                                <li>One link per touch. Calculator or meeting. Never both.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium mb-2">Clay personalization:</p>
+                            <ul class="list-disc list-inside space-y-1 text-gray-500">
+                                <li><code>{company}</code> and <code>{first_name}</code>: Clay People finder</li>
+                                <li><code>{vertical}</code>: Clay AI column (fashion, beauty, health, home, food, wellness)</li>
+                                <li><code>{email_tool}</code>: BuiltWith enrichment via Clay</li>
+                                <li>Calculator link varies by detected tool</li>
+                                <li><code>{brevo_meetings_link}</code>: Touch 3 clickers only</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- THE MACHINE -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Machine</h2>
+            <div class="mermaid mb-6">
+                flowchart TD
+                    subgraph OUTBOUND["OUTBOUND PATH"]
+                        SL["Store Leads\nShopify + US + $1-10M"] -->|API| CL["Clay\nEnrich + Score 0-100"]
+                        CL -->|"API push (score 70+)"| IN["Instantly\n4-touch sequence"]
+                        IN -->|"webhook: reply tag"| MK["Make.com\n1 scenario, 1 router"]
+                    end
+                    subgraph INBOUND["INBOUND PATH"]
+                        GA["Google Ads\nExact match keywords"] -->|"form + GCLID"| BR
+                    end
+                    MK -->|"interested"| BR["Brevo CRM\nPipeline + Meetings"]
+                    MK -->|"rejected"| BR
+                    BR -->|"deal won/lost"| MK2["Make.com\nFeedback scenario"]
+                    MK2 -->|"GCLID + timestamp"| GA2["Google Ads\nOffline conversion"]
+                    MK2 -->|"attributes"| GS["Google Sheets\nICP refinement"]
+            </div>
+            <p class="text-white font-semibold mb-4">Four tools. Two Make.com scenarios. No database. No CSV.</p>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead><tr><th>Tool</th><th>Role</th></tr></thead>
+                    <tbody>
+                        <tr><td class="text-white font-medium">Store Leads</td><td>Source: Shopify + US + $1-10M + Mailchimp/Klaviyo</td></tr>
+                        <tr><td class="text-white font-medium">Clay</td><td>Enrich (BuiltWith, contacts, email waterfall, verify) + score + push to Instantly via API</td></tr>
+                        <tr><td class="text-white font-medium">Instantly</td><td>Sequences + native reply classification (interested / not interested / wrong person / OOO)</td></tr>
+                        <tr><td class="text-white font-medium">Make.com</td><td>Scenario 1: reply routing. Scenario 2: feedback loop.</td></tr>
+                        <tr><td class="text-white font-medium">Brevo CRM</td><td>Pipeline, deals, stages, SDR assignment. Brevo Meetings (replaces Calendly). Eats its own dog food.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- SCORING -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Scoring</h2>
+            <p class="mb-6">Three filters. Each removes noise before the next stage invests more effort.</p>
+
+            <div class="scoring-box rounded-lg p-6 mb-4">
+                <h3 class="text-white font-bold mb-1">STAGE 1. THE BOUNCER</h3>
+                <p class="text-sm text-gray-500 mb-4">Clay, before any send. 6 yes/no rules. Score 0-100.</p>
+                <div class="grid grid-cols-2 gap-2 text-sm mb-4">
+                    <span>Revenue $1-10M</span><span class="text-lime-400 font-mono">+25</span>
+                    <span>Shopify confirmed</span><span class="text-lime-400 font-mono">+15</span>
+                    <span>Email tool = MC/Klaviyo</span><span class="text-lime-400 font-mono">+20</span>
+                    <span>Decision-maker title</span><span class="text-lime-400 font-mono">+20</span>
+                    <span>Company 5-50 employees</span><span class="text-lime-400 font-mono">+10</span>
+                    <span>Email verified</span><span class="text-lime-400 font-mono">+10</span>
+                </div>
+                <p class="text-lime-400 font-semibold text-sm">70+ enters Instantly. Below: discarded.</p>
+            </div>
+
+            <div class="text-center text-gray-600 text-2xl mb-4">&#8595;</div>
+
+            <div class="scoring-box rounded-lg p-6 mb-4">
+                <h3 class="text-white font-bold mb-1">STAGE 2. THE READER</h3>
+                <p class="text-sm text-gray-500 mb-4">Instantly, after reply. Native tags. No AI needed.</p>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between"><span>interested</span><span class="text-lime-400">Brevo CRM (contact + deal)</span></div>
+                    <div class="flex justify-between"><span>not_interested</span><span class="text-gray-500">Brevo suppression</span></div>
+                    <div class="flex justify-between"><span>wrong_person</span><span class="text-gray-500">Brevo suppression</span></div>
+                    <div class="flex justify-between"><span>replied</span><span class="text-gray-500">SDR reviews manually</span></div>
+                    <div class="flex justify-between"><span>OOO</span><span class="text-gray-500">Retry in 14 days</span></div>
+                </div>
+                <p class="text-sm text-gray-500 mt-4">Hierarchy: interested never downgrades. Same system running on my Fichet campaigns.</p>
+            </div>
+
+            <details class="bg-gray-900 rounded-lg p-4 mt-4">
+                <summary class="text-gray-400 font-medium">Stage 3. The Thermometer (Month 2+)</summary>
+                <div class="mt-4 text-sm">
+                    <p class="text-gray-400 mb-3">Brevo native automation on <code>engagement_score</code>:</p>
+                    <table>
+                        <thead><tr><th>Event</th><th>Points</th></tr></thead>
+                        <tbody>
+                            <tr><td>Link clicked</td><td class="text-lime-400">+10</td></tr>
+                            <tr><td>Pricing page visit</td><td class="text-lime-400">+20</td></tr>
+                            <tr><td>Form submitted</td><td class="text-lime-400">+25</td></tr>
+                            <tr><td>Meeting booked</td><td class="text-lime-400">+50</td></tr>
+                            <tr><td>No activity 14d</td><td class="text-red-400">-10</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="text-gray-500 mt-3">Score > 50: deal moves to "Hot," SDR priority notification. Month 3+: Brevo Predictive Scoring takes over.</p>
+                </div>
+            </details>
+
+            <p class="text-sm text-gray-500 mt-4"><strong class="text-gray-400">Dedup:</strong> Brevo uses email as unique key. Second submit = update, not duplicate. Instantly to Brevo routing checks "search by email" before creating.</p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- FEEDBACK LOOP -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">The Feedback Loop</h2>
+            <div class="bg-gray-900 rounded-lg p-6 mb-6">
+                <div class="flex items-center justify-center gap-4 flex-wrap text-sm text-center">
+                    <div class="bg-gray-800 rounded-lg p-3 min-w-[140px]">
+                        <p class="text-white font-medium">Google Ads</p>
+                        <p class="text-gray-500 text-xs">Exact match keywords</p>
+                    </div>
+                    <span class="text-lime-400">&#8594;</span>
+                    <div class="bg-gray-800 rounded-lg p-3 min-w-[140px]">
+                        <p class="text-white font-medium">Brevo LP</p>
+                        <p class="text-gray-500 text-xs">Form + GCLID capture</p>
+                    </div>
+                    <span class="text-lime-400">&#8594;</span>
+                    <div class="bg-gray-800 rounded-lg p-3 min-w-[140px]">
+                        <p class="text-white font-medium">Brevo CRM</p>
+                        <p class="text-gray-500 text-xs">SDR works deal</p>
+                    </div>
+                    <span class="text-lime-400">&#8594;</span>
+                    <div class="bg-gray-800 rounded-lg p-3 min-w-[140px]">
+                        <p class="text-white font-medium">Make.com</p>
+                        <p class="text-gray-500 text-xs">Offline conversion upload</p>
+                    </div>
+                    <span class="text-lime-400">&#8594; back to Google Ads</span>
+                </div>
+            </div>
+            <p class="text-sm">Fully controlled: exact-match keywords, manual CPC or target CPA. The offline conversion upload tells Google which clicks became real customers. You decide what to target. Google learns what to pay per click.</p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- ICP REFINEMENT -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">ICP Refinement</h2>
+            <p class="mb-4">When a deal hits "Won" or "Lost" in Brevo, a Make.com scenario fires:</p>
+            <ol class="list-decimal list-inside space-y-2 text-sm mb-4">
+                <li>Pull contact attributes from Brevo API (domain, revenue, platform, email tool, title, channel source)</li>
+                <li>Append one row to a Google Sheet</li>
+                <li>Weekly: if 20+ outcomes exist, AI node analyzes patterns ("what separates won from lost?")</li>
+                <li>Post findings to Slack. Human reviews. Adjusts next Clay list filters.</li>
+            </ol>
+            <p class="text-sm text-gray-500">What it detects: which email tool displaces better, which company size converts more, which titles respond, which channel performs. The AI suggests. The human decides.</p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- WEEK 1 -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">Week 1. What Actually Happens.</h2>
+            <div class="overflow-x-auto mb-6">
+                <table>
+                    <thead><tr><th>Day</th><th>Action</th><th>Owner</th></tr></thead>
+                    <tbody>
+                        <tr><td class="text-white">1</td><td>Buy 3-5 secondary domains. SPF/DKIM/DMARC. Start warmup.</td><td>GTM Engineer</td></tr>
+                        <tr><td class="text-white">1</td><td>Configure Brevo CRM: pipeline, attributes, meeting page.</td><td>GTM Engineer</td></tr>
+                        <tr><td class="text-white">2</td><td>Store Leads export: Shopify + US + $1-10M + MC/Klaviyo.</td><td>GTM Engineer</td></tr>
+                        <tr><td class="text-white">2</td><td>Clay table: import, enrich, score, filter 70+, push to Instantly.</td><td>GTM Engineer</td></tr>
+                        <tr><td class="text-white">3</td><td>Write 3 subject line variants + 2 opener variants.</td><td>GTM Engineer</td></tr>
+                        <tr><td class="text-white">3</td><td>Build Make.com scenarios: reply routing + feedback loop.</td><td>GTM Engineer</td></tr>
+                        <tr><td class="text-white">4-5</td><td>Domains warming. Write touches 2-4. Prep Google Ads.</td><td>GTM Eng + Paid</td></tr>
+                        <tr><td class="text-white">5</td><td>Test end-to-end: fake reply in Instantly to Brevo deal.</td><td>GTM Engineer</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="space-y-2 text-sm mb-4">
+                <p><span class="text-white font-medium">GTM Engineer:</span> List building, enrichment, scoring, sequences, copy, Make.com, Brevo CRM, reply handling, meetings.</p>
+                <p><span class="text-white font-medium">Paid specialist:</span> Google Ads campaign management.</p>
+                <p><span class="text-white font-medium">SDR:</span> Follow-up on interested leads.</p>
+                <p><span class="text-white font-medium">Brevo marketing:</span> LP modifications for AB test.</p>
+            </div>
+            <details class="bg-gray-900 rounded-lg p-4">
+                <summary class="text-gray-400 font-medium">What to test first</summary>
+                <ol class="list-decimal list-inside mt-3 space-y-2 text-sm text-gray-500">
+                    <li>Does the ICP score filter (70+) separate good leads from noise? Check first 50 replies.</li>
+                    <li>Does the US email tone land? Compare reply rates across 3 subject lines by day 14.</li>
+                    <li>Does Mailchimp or Klaviyo displacement convert better? Separate Instantly campaigns, compare by week 4.</li>
+                </ol>
+            </details>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- RISKS -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">Risks</h2>
+            <div class="space-y-4">
+                <div class="bg-gray-900 rounded-lg p-5">
+                    <p class="text-white font-semibold mb-2">Deliverability</p>
+                    <p class="text-sm">Cold domains burn if pushed too hard. Never send from brevo.com. Max 30/day/mailbox during warmup. Monitor bounce rate daily. Pause at >3%.</p>
+                </div>
+                <div class="bg-gray-900 rounded-lg p-5">
+                    <p class="text-white font-semibold mb-2">Reply rate below 2%</p>
+                    <p class="text-sm">ICP is wrong or US tone doesn't land. Test 3 subject lines week 1. Kill underperformers by day 10. Don't optimize a losing message. Rewrite.</p>
+                </div>
+                <div class="bg-gray-900 rounded-lg p-5">
+                    <p class="text-white font-semibold mb-2">SDR follow-up too slow</p>
+                    <p class="text-sm">Brevo automation notifies SDR within 5 minutes of interested tag. SLA: respond same business day.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- WHY ME -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-6">Why Me</h2>
+            <div class="space-y-4 leading-relaxed">
+                <p>I'm not a developer. I build production systems using AI coding tools. Clay enrichment waterfalls, Instantly campaigns with reply routing, Make.com scenarios, Supabase databases with PostgreSQL views and functions. All live. All running daily.</p>
+                <p>Most GTM Engineers use Airtable and Zapier. I think in data models. PostgreSQL with RLS, not spreadsheets. That's what makes the difference when a system needs to scale from 1 SDR to 10 without rebuilding everything.</p>
+                <p>I run multiple pipelines simultaneously today: inbound lead capture, outbound cold email campaigns, ecommerce integrations. Not demos. Real systems, real data, real stakeholders receiving automated reports every week.</p>
+                <p>Brevo CRM is the piece I haven't wired yet. I use Supabase as my pipeline today. But I know Brevo's API from transactional email integrations, and connecting Make.com to Brevo CRM is a straightforward build. I'd rather say that honestly than fake a demo.</p>
+                <p class="text-white font-semibold">I chose Case A over Case B because I don't pitch ideas. I build systems that run.</p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="text-center py-16">
+            <p class="text-gray-500 text-lg italic">Walkthrough of my live outbound system available in the call.</p>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-800 py-8 text-center text-sm text-gray-600">
+        Philippe Carpentier | Bulldozer Case A | April 2026
+    </footer>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'dark',
+            themeVariables: {
+                primaryColor: '#1f2937',
+                primaryTextColor: '#e5e7eb',
+                primaryBorderColor: '#374151',
+                lineColor: '#a3e635',
+                secondaryColor: '#111827',
+                tertiaryColor: '#1f2937',
+                fontFamily: 'Inter'
+            }
+        });
+    </script>
+
+</body>
+</html>
